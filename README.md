@@ -311,7 +311,7 @@ This project is licensed under the **ISC License**.
 
 **Piyush Pathak**
 
-- GitHub: [@your-github-username](https://github.com/your-username)
+- GitHub: [@piyushpathak01]([https://github.com/piyushpathak01/blog-application])
 
 ---
 
